@@ -1,0 +1,11 @@
+# Ignore virtual environment
+venv/
+*.pyc
+__pycache__/
+
+# Ignore large raw data
+data/raw/
+
+# Ignore local IDE files
+.vscode/
+.ipynb_checkpoints/
